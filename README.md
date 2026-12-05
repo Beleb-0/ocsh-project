@@ -4,7 +4,7 @@ Projet du cours **Systèmes d'Exploitation — UIR / ESIN**
 · Groupe : ZYAZ
 
 OCSH est un petit interpréteur de commandes écrit en C, construit directement
-sur les appels système POSIX (`fork`, `execvp`, `waitpid`, `pipe`, `dup2`, `signal`).
+sur les appels système POSIX (`fork`, `execvp`, `waitpid`, `pipe`, `dup2`, `signal`),
 
 ## Ce que fait OCSH
 
