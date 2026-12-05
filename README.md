@@ -1,3 +1,33 @@
+## Contributors
+
+<a href="https://github.com/zmimra">
+  <img src="https://github.com/zmimra.png" width="80px;" alt="zmimra"/>
+  </a>
+ROUMANI Ziad
+
+------------------------------------------------------------------------------
+
+<a href="https://github.com/Beleb-0">
+  <img src="https://github.com/Beleb-0.png" width="80px;" alt="Beleb-0"/>
+  </a>
+  LOUKID Youssef
+
+  ------------------------------------------------------------------------------
+
+<a href="https://github.com/anirouahssi">
+  <img src="https://github.com/anirouahssi.png" width="80px;" alt="anirouahssi"/>
+  </a>
+  OUAHSSI Anir
+
+  ------------------------------------------------------------------------------
+
+<a href="https://github.com/zaidmehdaoui123-bit">
+  <img src="https://github.com/zaidmehdaoui123-bit.png" width="80px;" alt="zaidmehdaoui123-bit"/>
+  </a>
+MEHDAOUI Zaid
+
+  ------------------------------------------------------------------------------
+
 # OCSH — Mini-shell Unix en C
 
 Projet du cours **Systèmes d'Exploitation — UIR / ESIN**
