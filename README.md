@@ -1,12 +1,49 @@
 ## Contributors
 
-| Membre | GitHub |
-|---|---|
-| ROUMANI Ziad | <a href="https://github.com/zmimra"> <img src="https://github.com/zmimra.png" width="30px;" alt="zmimra"/></a>[zmimra](https://github.com/zmimra) |
-| LOUKID Youssef | <a href="https://github.com/Beleb-0"> <img src="https://github.com/Beleb-0.png" width="30px;" alt="Beleb-0"/></a>[Beleb-0](https://github.com/Beleb-0) |
-| OUAHSSI Anir | <a href="https://github.com/anirouahssi"> <img src="https://github.com/anirouahssi.png" width="30px;" alt="anirouahssi"/></a>[anirouahssi](https://github.com/anirouahssi) |
-| MEHDAOUI Zaid | <a href="https://github.com/zaidmehdaoui123-bit"> <img src="https://github.com/zaidmehdaoui123-bit.png" width="30px;" alt="zaidmehdaoui123-bit"/></a>[zaidmehdaoui123-bit](https://github.com/zaidmehdaoui123-bit) |
+## Contributors
 
+<table>
+  <tr>
+    <th>Membre</th>
+    <th>GitHub</th>
+  </tr>
+  <tr>
+    <td>ROUMANI Ziad</td>
+    <td>
+      <a href="https://github.com/zmimra">
+        <img src="https://github.com/zmimra.png" width="40" align="middle">
+        zmimra
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>LOUKID Youssef</td>
+    <td>
+      <a href="https://github.com/Beleb-0">
+        <img src="https://github.com/Beleb-0.png" width="40" align="middle">
+        Beleb-0
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>OUAHSSI Anir</td>
+    <td>
+      <a href="https://github.com/anirouahssi">
+        <img src="https://github.com/anirouahssi.png" width="40" align="middle">
+        anirouahssi
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>MEHDAOUI Zaid</td>
+    <td>
+      <a href="https://github.com/zaidmehdaoui123-bit">
+        <img src="https://github.com/zaidmehdaoui123-bit.png" width="40" align="middle">
+        zaidmehdaoui123-bit
+      </a>
+    </td>
+  </tr>
+</table>
 
   ------------------------------------------------------------------------------
 
